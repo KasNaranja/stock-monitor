@@ -29147,28 +29147,29 @@
           "mtime": "2026-12-04T12:02:06+00:00",
           "size": 490044,
           "detectado": "2026-12-04T12:31:19+00:00"
+        },
+        {
+          "mtime": "2026-12-04T12:32:09+00:00",
+          "size": 490046,
+          "detectado": "2026-12-04T13:01:25+00:00"
         }
       ],
       "actual": {
-        "mtime": "2026-12-04T12:02:06+00:00",
-        "size": 490044
+        "mtime": "2026-12-04T12:32:09+00:00",
+        "size": 490046
       }
     }
   },
-  "ultima_comprobacion": "2026-12-04T12:31:19+00:00",
+  "ultima_comprobacion": "2026-12-04T13:01:25+00:00",
   "procesos": {
     "subir_tradeinn": {
       "actual": {
-        "ultimo_fichero": "TRADEINN_20261204_1231.csv",
-        "mtime": "2026-12-04T12:31:00+00:00",
+        "ultimo_fichero": "TRADEINN_20261204_1301.csv",
+        "mtime": "2026-12-04T13:01:00+00:00",
         "num_skus": 24077,
         "total_stock": 383535
       },
       "eventos": [
-        {
-          "mtime": "2026-11-18T13:01:00+00:00",
-          "fichero": "TRADEINN_20261118_1301.csv"
-        },
         {
           "mtime": "2026-11-18T13:31:00+00:00",
           "fichero": "TRADEINN_20261118_1331.csv"
@@ -32228,6 +32229,10 @@
         {
           "mtime": "2026-12-04T12:31:00+00:00",
           "fichero": "TRADEINN_20261204_1231.csv"
+        },
+        {
+          "mtime": "2026-12-04T13:01:00+00:00",
+          "fichero": "TRADEINN_20261204_1301.csv"
         }
       ]
     }
