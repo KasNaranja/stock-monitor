@@ -1,11 +1,6 @@
 {
   "eventos": [
     {
-      "mtime": "2026-11-05T18:31:24+00:00",
-      "ok": true,
-      "cambio": true
-    },
-    {
       "mtime": "2026-11-05T19:01:29+00:00",
       "ok": true,
       "cambio": true
@@ -7499,10 +7494,15 @@
       "mtime": "2026-12-09T15:31:20+00:00",
       "ok": true,
       "cambio": true
+    },
+    {
+      "mtime": "2026-12-09T16:01:40+00:00",
+      "ok": true,
+      "cambio": true
     }
   ],
   "actual": {
-    "mtime": "2026-12-09T15:31:20+00:00",
+    "mtime": "2026-12-09T16:01:40+00:00",
     "ok": true,
     "cambio": true
   }
