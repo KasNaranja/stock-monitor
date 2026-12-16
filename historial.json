@@ -32545,20 +32545,16 @@
       }
     }
   },
-  "ultima_comprobacion": "2026-12-16T15:01:32+00:00",
+  "ultima_comprobacion": "2026-12-16T15:31:25+00:00",
   "procesos": {
     "subir_tradeinn": {
       "actual": {
-        "ultimo_fichero": "TRADEINN_20261216_1501.csv",
-        "mtime": "2026-12-16T15:01:00+00:00",
+        "ultimo_fichero": "TRADEINN_20261216_1531.csv",
+        "mtime": "2026-12-16T15:31:00+00:00",
         "num_skus": 24077,
         "total_stock": 377455
       },
       "eventos": [
-        {
-          "mtime": "2026-11-30T15:31:00+00:00",
-          "fichero": "TRADEINN_20261130_1531.csv"
-        },
         {
           "mtime": "2026-11-30T16:01:00+00:00",
           "fichero": "TRADEINN_20261130_1601.csv"
@@ -35622,6 +35618,10 @@
         {
           "mtime": "2026-12-16T15:01:00+00:00",
           "fichero": "TRADEINN_20261216_1501.csv"
+        },
+        {
+          "mtime": "2026-12-16T15:31:00+00:00",
+          "fichero": "TRADEINN_20261216_1531.csv"
         }
       ]
     }
